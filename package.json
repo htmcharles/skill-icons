@@ -4,8 +4,8 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "dev": "node init && node build.js && miniflare --watch",
-    "build": "node init && node build.js",
+    "dev": "node build.js && miniflare --watch",
+    "build": "node build.js",
     "deploy": "node build.js && wrangler publish"
   },
   "devDependencies": {
